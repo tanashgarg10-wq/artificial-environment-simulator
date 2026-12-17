@@ -1,0 +1,25 @@
+name: Verify controller
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test control logic and reproduce trace
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror tests/control_test.cpp -o /tmp/check
+          /tmp/check
+          g++ -std=c++11 -Wall -Wextra -Werror tests/replay.cpp -o /tmp/replay
+          /tmp/replay > /tmp/trace.csv
+          diff -u tests/simulated.csv /tmp/trace.csv
+          python tests/plot.py
+          git diff --exit-code -- docs/response.svg
+      - name: Build Nano firmware and diagnostics
+        run: |
+          python -m pip install platformio
+          pio run -e rev_b -e chamber -e chamber_live -e bus_test -e air_test -e panel_test
