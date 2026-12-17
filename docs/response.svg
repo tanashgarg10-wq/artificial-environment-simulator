@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="398" viewBox="0 0 1100 398">
+<title>Simulated controller outputs in the first 28 seconds after dawn</title>
+<rect width="1100" height="398" rx="14" fill="#f4f7f5"/>
+<g font-family="Arial, sans-serif" fill="#173b35">
+<text x="36" y="40" font-size="25" font-weight="700" fill="#173b35" text-anchor="start">Control requests after scheduled lights-on</text>
+<text x="1060" y="39" font-size="15" font-weight="700" fill="#267766" text-anchor="end">SIMULATED INPUTS</text>
+<text x="36" y="70" font-size="17" font-weight="400" fill="#173b35" text-anchor="start">Filled intervals show active requests. The final sample at 28 s restores the lamp request.</text>
+<path d="M186,111 V320" stroke="#dce4e0"/>
+<text x="186" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">0s</text>
+<path d="M248,111 V320" stroke="#dce4e0"/>
+<text x="248" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">2s</text>
+<path d="M310,111 V320" stroke="#dce4e0"/>
+<text x="310" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">4s</text>
+<path d="M372,111 V320" stroke="#dce4e0"/>
+<text x="372" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">6s</text>
+<path d="M434,111 V320" stroke="#dce4e0"/>
+<text x="434" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">8s</text>
+<path d="M496,111 V320" stroke="#dce4e0"/>
+<text x="496" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">10s</text>
+<path d="M558,111 V320" stroke="#dce4e0"/>
+<text x="558" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">12s</text>
+<path d="M620,111 V320" stroke="#dce4e0"/>
+<text x="620" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">14s</text>
+<path d="M682,111 V320" stroke="#dce4e0"/>
+<text x="682" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">16s</text>
+<path d="M744,111 V320" stroke="#dce4e0"/>
+<text x="744" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">18s</text>
+<path d="M806,111 V320" stroke="#dce4e0"/>
+<text x="806" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">20s</text>
+<path d="M868,111 V320" stroke="#dce4e0"/>
+<text x="868" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">22s</text>
+<path d="M930,111 V320" stroke="#dce4e0"/>
+<text x="930" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">24s</text>
+<path d="M992,111 V320" stroke="#dce4e0"/>
+<text x="992" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">26s</text>
+<path d="M1054,111 V320" stroke="#dce4e0"/>
+<text x="1054" y="100" font-size="14" font-weight="400" fill="#43655f" text-anchor="middle">28s</text>
+<text x="36" y="139" font-size="17" font-weight="600" fill="#173b35" text-anchor="start">Grow light</text>
+<rect x="186" y="119" width="868" height="26" fill="#e2eae5"/>
+<rect x="186.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<rect x="248.0" y="119" width="310.0" height="26" fill="#c98516"/>
+<rect x="558.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<rect x="620.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<rect x="806.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<rect x="868.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<rect x="930.0" y="119" width="62.0" height="26" fill="#c98516"/>
+<text x="36" y="181" font-size="17" font-weight="600" fill="#173b35" text-anchor="start">Ventilation</text>
+<rect x="186" y="161" width="868" height="26" fill="#e2eae5"/>
+<rect x="620.0" y="161" width="62.0" height="26" fill="#247769"/>
+<rect x="682.0" y="161" width="62.0" height="26" fill="#247769"/>
+<rect x="744.0" y="161" width="62.0" height="26" fill="#247769"/>
+<rect x="806.0" y="161" width="62.0" height="26" fill="#247769"/>
+<rect x="868.0" y="161" width="62.0" height="26" fill="#247769"/>
+<text x="36" y="223" font-size="17" font-weight="600" fill="#173b35" text-anchor="start">Humidifier</text>
+<rect x="186" y="203" width="868" height="26" fill="#e2eae5"/>
+<rect x="248.0" y="203" width="310.0" height="26" fill="#3079a6"/>
+<text x="36" y="265" font-size="17" font-weight="600" fill="#173b35" text-anchor="start">Heat lockout</text>
+<rect x="186" y="245" width="868" height="26" fill="#e2eae5"/>
+<rect x="682.0" y="245" width="62.0" height="26" fill="#b44b39"/>
+<rect x="744.0" y="245" width="62.0" height="26" fill="#b44b39"/>
+<text x="36" y="307" font-size="17" font-weight="600" fill="#173b35" text-anchor="start">Sensor fault</text>
+<rect x="186" y="287" width="868" height="26" fill="#e2eae5"/>
+<rect x="992.0" y="287" width="62.0" height="26" fill="#683f76"/>
+<text x="36" y="362" font-size="16" font-weight="600" fill="#173b35" text-anchor="start">02 s   Dry air starts a pulse</text>
+<text x="366" y="362" font-size="16" font-weight="600" fill="#173b35" text-anchor="start">16 s   Heat suppresses the lamp</text>
+<text x="740" y="362" font-size="16" font-weight="600" fill="#173b35" text-anchor="start">26 s   Bad reading clears outputs</text>
+</g></svg>
