@@ -1,0 +1,24 @@
+Variant,Reference,Quantity,Part,Notes
+Rev B,A1,1,Arduino Nano classic ATmega328P,5 V 16 MHz Mini-B
+Rev B,A1 sockets,2,1x15 female 2.54 mm,15.24 mm row spacing
+Rev B,J2,1,Parallel 1602 LCD,80 x 36 mm with 1x16 female socket on carrier
+Rev B,J3,1,DS3231 ZS-042,Straight long 1x6 pins
+Rev B,J4,1,5 V active-low relay module,Driver and flyback protection with 1x3 pins
+Rev B,F1,1,MF-RHT050 resettable fuse,0.5 A hold
+Rev B,R1,1,10 kohm,Relay input pull-up
+Rev B,R2,1,100 ohm 1/4 W,LCD backlight
+Rev B,R3 R4,2,4.7 kohm,Optional I2C pull-ups
+Rev B,RV1,1,3296W-1-103LF 10 kohm,LCD contrast
+Rev B,C1,1,1 uF X7R,At least 10 V
+Rev B,C2 C3,2,100 nF ceramic,At least 10 V
+Rev B,USB,1,Regulated 5 V supply,Check loaded rail and current budget
+Rev B,H1-H4,4,M3 x 6,PCB mounting
+Rev B,Lid,4,M3 x 8,Case closure
+Rev B,LCD supports,4,M2 sets with insulating spacers,Match seated LCD height
+Rev B,Housing,1,Base and lid plus clear lens,See case guide for gland and fasteners
+Extension,Air,1,5 V compatible SHT31 breakout,Address 0x44
+Extension,Light,1,Photoresistor plus 10 kohm resistor,Relative light divider
+Extension,Outputs,2,Active-high low-voltage driver input,Each with external 10 kohm default-off pulldown
+Extension,Ventilation,1,Low-voltage DC fan and rated driver,External supply and load protection
+Extension,Humidity,1,Humidifier with low-voltage enable,Independent dry-run protection
+Extension,Interface,1,Nano interposer or breakout harness,Not included in Rev B fabrication files
